@@ -35,16 +35,10 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <br />
-      <img src="assets/gateway.png" width="100%" alt="API Gateway en Go"/>
-      <h4>⚓ API Gateway · Industria naval</h4>
-      <p><small>Reenvío transparente y autenticación JWT frente a dos APIs de negocio, desplegado en OpenShift. <i>Código privado.</i></small></p>
-    </td>
-    <td width="50%" align="center" valign="top">
+    <td colspan="2" align="center" valign="top">
       <br />
       <a href="https://github.com/JuanJimenezGuardo/CV_Juan_Jimenez" target="_blank">
-        <img src="assets/cv.png" width="100%" alt="Hoja de vida como código"/>
+        <img src="assets/cv.png" width="50%" alt="Hoja de vida como código"/>
       </a>
       <h4>📄 Hoja de vida como código</h4>
       <p><small>CV en LaTeX versionado en Git y compilado automáticamente con GitHub Actions.</small></p>
@@ -52,6 +46,23 @@
   </tr>
 </table>
 </div>
+
+---
+
+## ⚓ Experiencia en la industria naval
+
+<sub>Plataformas internas de una corporación de ciencia y tecnología naval. <i>Código privado.</i></sub>
+
+<div align="center">
+  <img src="assets/gateway.png" width="80%" alt="API Gateway en Go"/>
+  <h4>🔀 API Gateway en Go</h4>
+  <p><small>Punto de entrada único a los servicios de la corporación: reenvío transparente, autenticación JWT y documentación OpenAPI unificada, desplegado en OpenShift.</small></p>
+</div>
+
+- **Plataforma de gestión de operaciones** integrada con **SAP MM/PS**, que reemplazó procesos en hojas de cálculo: levantamiento de requerimientos con las áreas operativas y rediseño del modelo relacional.
+- **Integración con SAP** para solicitudes de pedido y reservas de materiales.
+- **Portales corporativos** (empleados y proveedores): autenticación corporativa, módulos de autogestión y consumo de APIs a través del gateway.
+- **Stack:** Laravel 10 · Vue 3 · Inertia.js · Go · MySQL · SQL Server · OpenShift.
 
 ---
 
