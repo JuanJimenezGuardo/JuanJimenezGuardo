@@ -34,16 +34,6 @@
       <p><small>Controles de la norma convertidos en flujos de trabajo y un modelo de datos. Django, PostgreSQL y React.</small></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <br />
-      <a href="https://github.com/JuanJimenezGuardo/CV_Juan_Jimenez" target="_blank">
-        <img src="assets/cv.png" width="50%" alt="Hoja de vida como código"/>
-      </a>
-      <h4>📄 Hoja de vida como código</h4>
-      <p><small>CV en LaTeX versionado en Git y compilado automáticamente con GitHub Actions.</small></p>
-    </td>
-  </tr>
 </table>
 </div>
 
