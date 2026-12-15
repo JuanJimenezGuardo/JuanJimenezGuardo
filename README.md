@@ -51,17 +51,16 @@
 
 ## ⚓ Experiencia en la industria naval
 
-<sub>Plataformas internas de una corporación de ciencia y tecnología naval. <i>Código privado.</i></sub>
+<sub>Soluciones desarrolladas para el sector naval.</sub>
 
 <div align="center">
-  <img src="assets/api-gateway.png" width="80%" alt="API Gateway en Go"/>
-  <h4>🔀 API Gateway en Go</h4>
-  <p><small>Punto de entrada único a los servicios de la corporación: reenvío transparente, autenticación JWT y documentación OpenAPI unificada, desplegado en OpenShift.</small></p>
+  <img src="assets/gateway-diagrama.png" width="80%" alt="API Gateway"/>
+  <h4>🔀 API Gateway</h4>
+  <p><small>Punto de entrada único a los servicios de la organización, con autenticación por tokens y documentación de APIs unificada.</small></p>
 </div>
 
 - **Plataforma de gestión de operaciones** integrada con **SAP MM/PS**, que reemplazó procesos en hojas de cálculo: levantamiento de requerimientos con las áreas operativas y rediseño del modelo relacional.
 - **Integración con SAP** para solicitudes de pedido y reservas de materiales.
-- **Stack:** Laravel 10 · Vue 3 · Inertia.js · Go · MySQL · SQL Server · OpenShift.
 
 ---
 
