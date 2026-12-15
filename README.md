@@ -61,7 +61,6 @@
 
 - **Plataforma de gestión de operaciones** integrada con **SAP MM/PS**, que reemplazó procesos en hojas de cálculo: levantamiento de requerimientos con las áreas operativas y rediseño del modelo relacional.
 - **Integración con SAP** para solicitudes de pedido y reservas de materiales.
-- **Portales corporativos** (empleados y proveedores): autenticación corporativa, módulos de autogestión y consumo de APIs a través del gateway.
 - **Stack:** Laravel 10 · Vue 3 · Inertia.js · Go · MySQL · SQL Server · OpenShift.
 
 ---
