@@ -54,7 +54,7 @@
 <sub>Plataformas internas de una corporación de ciencia y tecnología naval. <i>Código privado.</i></sub>
 
 <div align="center">
-  <img src="assets/gateway.png" width="80%" alt="API Gateway en Go"/>
+  <img src="assets/api-gateway.png" width="80%" alt="API Gateway en Go"/>
   <h4>🔀 API Gateway en Go</h4>
   <p><small>Punto de entrada único a los servicios de la corporación: reenvío transparente, autenticación JWT y documentación OpenAPI unificada, desplegado en OpenShift.</small></p>
 </div>
